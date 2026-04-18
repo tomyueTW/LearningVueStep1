@@ -1,0 +1,29 @@
+{
+  "name": "learningvuestep1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@quasar/extras": "^1.18.0",
+    "@quasar/vite-plugin": "^1.11.0",
+    "quasar": "^2.19.3",
+    "vue": "^3.5.32"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "sass-embedded": "^1.99.0",
+    "vite": "^8.0.8"
+  }
+}

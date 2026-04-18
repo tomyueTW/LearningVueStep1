@@ -1,0 +1,92 @@
+# 3.1 Quasar 核心組件 (Q-Table & Q-Chip)
+
+> 週次：第三週 | 狀態：🔲 未開始
+
+## 學習目標
+
+熟悉企業級 UI 框架的封裝邏輯，掌握 Scoped Slots 的核心概念。
+
+## 重點知識
+
+### Scoped Slots（作用域插槽）
+
+Scoped Slots 是在 `q-table` 中自定義欄位的核心機制。
+
+```html
+<q-table :rows="rows" :columns="columns">
+  <!-- 自定義 body cell：針對特定欄位 -->
+  <template #body-cell-tags="props">
+    <q-td :props="props">
+      <q-chip
+        v-for="tag in props.row.tags"
+        :key="tag.id"
+        :color="tag.color"
+        text-color="white"
+        size="sm"
+      >
+        {{ tag.label }}
+      </q-chip>
+    </q-td>
+  </template>
+</q-table>
+```
+
+**Slot 的命名規則：**
+- `#body-cell-{column-name}`：自定義特定欄位的 cell
+- `#body-cell`：自定義所有欄位的 cell
+- `#header-cell-{column-name}`：自定義特定欄位的 header
+
+### Q-Table 基本結構
+
+```js
+const columns = [
+  { name: 'name', label: '名稱', field: 'name', align: 'left', sortable: true },
+  { name: 'status', label: '狀態', field: 'status', align: 'center' },
+  { name: 'tags', label: '標籤', field: 'tags', align: 'left' },
+];
+
+const rows = [
+  { id: 1, name: 'Item A', status: 'active', tags: [{ id: 1, label: 'Vue', color: 'green' }] },
+];
+```
+
+### Q-Chip 常用屬性
+
+```html
+<q-chip
+  color="primary"
+  text-color="white"
+  icon="label"
+  size="sm"
+  removable
+  @remove="onRemove"
+>
+  標籤文字
+</q-chip>
+```
+
+## 練習作業
+
+建立一個 Quasar Table，並在特定欄位實作自定義的 HTML 結構。
+
+- [ ] 練習 1：建立一個基本的 `q-table`，包含至少 4 個欄位
+- [ ] 練習 2：使用 Scoped Slot 自定義「標籤」欄位，渲染 `q-chip` 列表
+- [ ] 練習 3：加入排序與篩選功能
+- [ ] 練習 4：實作列的點擊事件與行選取功能
+
+## 自我檢核
+
+- [ ] 能解釋 Scoped Slots 的運作原理
+- [ ] 能使用 `#body-cell-{name}` 自定義特定欄位
+- [ ] 能配置 q-table 的 columns 定義
+- [ ] 能使用 q-chip 的常用屬性與事件
+- [ ] 能閱讀 Quasar 官方文件找到所需的 API
+
+## 參考資源
+
+- [Quasar Q-Table 文件](https://quasar.dev/vue-components/table)
+- [Quasar Q-Chip 文件](https://quasar.dev/vue-components/chip)
+
+## 學習筆記
+
+（完成學習後在此記錄心得與發現）
