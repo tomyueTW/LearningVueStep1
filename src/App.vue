@@ -1,7 +1,7 @@
 <template>
-  <Exercise1_2 />
+  <Exercise2_1 />
 </template>
 
 <script setup>
-import Exercise1_2 from './pages/Exercise1-2.vue';
+import Exercise2_1 from './pages/Exercise2-1.vue';
 </script>
