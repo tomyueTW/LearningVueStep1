@@ -15,10 +15,21 @@
         <!-- 傳入 :title, :priority, :done 三個 props -->
         <!-- 監聽 @toggle 和 @delete 事件 -->
         <div class="q-gutter-sm">
-
+          <TaskCard
+            v-for="task in tasks"
+            :key="task.id"
+            :title="task.title"
+            :priority="task.priority"
+            :done="task.done"
+            @toggle="toggleTask(task.id)"
+            @delete="deleteTask(task.id)"
+          />
         </div>
 
         <!-- TODO 6：當 tasks 為空時顯示提示 -->
+         <p v-if="tasks.length === 0 " class="q-mt-md text-grey">
+          tasks 為空
+         </p>
 
 
         <q-separator class="q-my-lg" />
@@ -52,6 +63,12 @@
         <!-- TODO 7：寫一個摘要區塊 -->
         <!-- 顯示：總任務數、已完成數、未完成數 -->
         <!-- 提示：用 computed 或直接在 template 中算 -->
+         <h5 class="q-mb-sm">摘要</h5>
+         <div class="q-pa-md bg-grey-2 rounded-borders">
+          <p>總任務數：{{ tasks.length }}</p>
+          <p>已完成數：{{ tasks.filter(b => b.done).length }}</p>
+          <p>未完成數：{{ tasks.filter(b => !b.done).length }}</p>
+         </div>
 
       </q-page>
     </q-page-container>
@@ -61,6 +78,8 @@
 <script setup>
 import { ref } from 'vue';
 // TODO 8：import TaskCard 子元件
+import TaskCard from '../components/TaskCard.vue';
+
 
 
 // ---- 資料 ----
@@ -85,13 +104,24 @@ const priorityOptions = [
 
 function toggleTask(id) {
   // 找到對應的 task，把 done 反轉
+  const task = tasks.value.find(t => t.id === id);
+  task.done = !task.done;
 }
 
 function deleteTask(id) {
   // 從 tasks 中移除該 task
+  tasks.value = tasks.value.filter(t => t.id !== id)
 }
 
 function addTask() {
   // 新增一筆 task 到 tasks，然後清空 newTitle
+  if (!newTitle.value.trim()) return;
+  tasks.value.push({
+    id: nextId++,
+    title: newTitle.value.trim(),
+    priority: newPriority.value,
+    done: false
+  })
+  newTitle.value = '';
 }
 </script>
