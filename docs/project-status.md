@@ -1,6 +1,6 @@
 # 專案進度追蹤
 
-> 最後更新：2026-04-16
+> 最後更新：2026-05-08
 
 ## 總覽
 
@@ -24,8 +24,8 @@
 
 | 項目 | 檢核文件 | 狀態 |
 |------|----------|------|
-| 2.1 Composition API (Setup) | [week2-1-composition-api.md](articles/week2-1-composition-api.md) | 🔄 進行中 |
-| 2.2 Computed vs Methods | [week2-2-computed-vs-methods.md](articles/week2-2-computed-vs-methods.md) | 🔲 未開始 |
+| 2.1 Composition API (Setup) | [week2-1-composition-api.md](articles/week2-1-composition-api.md) | ✅ 完成 |
+| 2.2 Computed vs Methods | [week2-2-computed-vs-methods.md](articles/week2-2-computed-vs-methods.md) | 🔄 進行中 |
 
 ## 第三週：Quasar 與 UI 組件思維
 
