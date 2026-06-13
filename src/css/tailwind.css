@@ -1,0 +1,5 @@
+/* Tailwind 三個進入點 */
+/* base 在 preflight 關閉下幾乎不產出內容，保留以備未來自訂 base 樣式 */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
