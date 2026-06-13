@@ -31,7 +31,7 @@
 
 | 項目 | 檢核文件 | 狀態 |
 |------|----------|------|
-| 3.1 Quasar 核心組件 (Q-Table & Q-Chip) | [week3-1-quasar-components.md](articles/week3-1-quasar-components.md) | 🔄 進行中 |
+| 3.1 Quasar 核心組件 (Q-Table & Q-Chip) | [week3-1-quasar-components.md](articles/week3-1-quasar-components.md) | ✅ 完成 |
 | 3.2 CSS 混合模式 (BEM + Tailwind) | [week3-2-css-bem-tailwind.md](articles/week3-2-css-bem-tailwind.md) | 🔲 未開始 |
 
 ## 第四週：實戰演練 (VibeGrid 或 AI Orchestrator)

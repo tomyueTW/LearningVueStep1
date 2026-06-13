@@ -39,6 +39,18 @@
           <!--     want    → 灰色「想讀」                      -->
           <!--   提示：可在 script 寫一個 statusMeta 物件對照表  -->
           <!-- ============================================ -->
+          
+          <template #body-cell-status="props">
+            <q-td :props="props">
+              <q-chip
+                :color="statusMeta[props.row.status].color"
+                text-color="white"
+                size="sm"
+              >
+                {{ statusMeta[props.row.status].label }}
+              </q-chip>
+            </q-td>
+          </template>
 
 
           <!-- ============================================ -->
@@ -47,6 +59,21 @@
           <!--   每個 chip 用 tag.color 上色、白色文字、size sm -->
           <!-- ============================================ -->
 
+          <template #body-cell-tags="props">
+            <q-td :props="props">
+              <q-chip
+                v-for="tag in props.row.tags"
+                :key="tag.id"
+                :color="tag.color"
+                text-color="white"
+                size="sm"
+                icon="label"
+              >
+                {{ tag.label }}
+              </q-chip>
+            </q-td>
+          </template>
+
 
           <!-- ============================================ -->
           <!-- TODO 3：自訂「評分」欄 (#body-cell-rating)      -->
@@ -54,6 +81,18 @@
           <!--   提示：可用 q-rating，或用 q-icon name="star"  -->
           <!--   readonly，size sm                            -->
           <!-- ============================================ -->
+
+          <template #body-cell-rating="props">
+            <q-td :props="props">
+              <q-rating
+                :model-value="props.row.rating"
+                :max="5"
+                readonly
+                size="sm"
+                color="amber"
+              />
+            </q-td>
+          </template>
 
 
         </q-table>
@@ -105,11 +144,11 @@ const books = ref([
 const filter = ref('');
 
 // TODO 1 提示：狀態對照表（自由使用）
-// const statusMeta = {
-//   reading: { label: '閱讀中', color: 'blue' },
-//   done:    { label: '已讀完', color: 'green' },
-//   want:    { label: '想讀',   color: 'grey' },
-// };
+const statusMeta = {
+  reading: { label: '閱讀中', color: 'blue' },
+  done:    { label: '已讀完', color: 'green' },
+  want:    { label: '想讀',   color: 'grey' },
+};
 
 // ============================================================
 // TODO 4：建立 computed — doneCount
@@ -117,6 +156,6 @@ const filter = ref('');
 // ============================================================
 const doneCount = computed(() => {
   // 把這行換成正確的實作
-  return 0;
+  return books.value.filter(e => e.status === 'done').length
 });
 </script>
