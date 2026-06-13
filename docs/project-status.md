@@ -1,13 +1,13 @@
 # 專案進度追蹤
 
-> 最後更新：2026-05-08
+> 最後更新：2026-06-13
 
 ## 總覽
 
 | 週次 | 主題 | 狀態 | 開始日期 | 完成日期 |
 |------|------|------|----------|----------|
 | 第一週 | 核心語法與 JS 現代化 | ✅ 完成 | 2026-04-16 | 2026-04-24 |
-| 第二週 | Vue 3 組件與資料流 | 🔄 進行中 | 2026-04-24 | - |
+| 第二週 | Vue 3 組件與資料流 | ✅ 完成 | 2026-04-24 | 2026-06-13 |
 | 第三週 | Quasar 與 UI 組件思維 | 🔲 未開始 | - | - |
 | 第四週 | 實戰演練 | 🔲 未開始 | - | - |
 
@@ -25,7 +25,7 @@
 | 項目 | 檢核文件 | 狀態 |
 |------|----------|------|
 | 2.1 Composition API (Setup) | [week2-1-composition-api.md](articles/week2-1-composition-api.md) | ✅ 完成 |
-| 2.2 Computed vs Methods | [week2-2-computed-vs-methods.md](articles/week2-2-computed-vs-methods.md) | 🔄 進行中 |
+| 2.2 Computed vs Methods | [week2-2-computed-vs-methods.md](articles/week2-2-computed-vs-methods.md) | ✅ 完成 |
 
 ## 第三週：Quasar 與 UI 組件思維
 
