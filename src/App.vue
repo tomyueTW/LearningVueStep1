@@ -3,5 +3,5 @@
 </template>
 
 <script setup>
-import Exercise from './pages/Exercise2-2-practice.vue';
+import Exercise from './pages/Exercise3-1-practice.vue';
 </script>

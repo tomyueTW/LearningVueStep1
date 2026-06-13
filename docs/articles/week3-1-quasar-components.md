@@ -1,6 +1,13 @@
 # 3.1 Quasar 核心組件 (Q-Table & Q-Chip)
 
-> 週次：第三週 | 狀態：🔲 未開始
+> 週次：第三週 | 狀態：🔄 進行中
+
+## 實作對應檔案
+
+| 檔案 | 內容 |
+|------|------|
+| `src/pages/Exercise3-1.vue` | Demo：員工表格，示範 `#body-cell-status` / `#body-cell-tags` / `#body-cell-salary` 三個作用域插槽 |
+| `src/pages/Exercise3-1-practice.vue` | 練習：書籍管理表格（含 TODO 1~4 待完成） |
 
 ## 學習目標
 

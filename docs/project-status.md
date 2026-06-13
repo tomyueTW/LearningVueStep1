@@ -8,7 +8,7 @@
 |------|------|------|----------|----------|
 | 第一週 | 核心語法與 JS 現代化 | ✅ 完成 | 2026-04-16 | 2026-04-24 |
 | 第二週 | Vue 3 組件與資料流 | ✅ 完成 | 2026-04-24 | 2026-06-13 |
-| 第三週 | Quasar 與 UI 組件思維 | 🔲 未開始 | - | - |
+| 第三週 | Quasar 與 UI 組件思維 | 🔄 進行中 | 2026-06-13 | - |
 | 第四週 | 實戰演練 | 🔲 未開始 | - | - |
 
 ---
@@ -31,7 +31,7 @@
 
 | 項目 | 檢核文件 | 狀態 |
 |------|----------|------|
-| 3.1 Quasar 核心組件 (Q-Table & Q-Chip) | [week3-1-quasar-components.md](articles/week3-1-quasar-components.md) | 🔲 未開始 |
+| 3.1 Quasar 核心組件 (Q-Table & Q-Chip) | [week3-1-quasar-components.md](articles/week3-1-quasar-components.md) | 🔄 進行中 |
 | 3.2 CSS 混合模式 (BEM + Tailwind) | [week3-2-css-bem-tailwind.md](articles/week3-2-css-bem-tailwind.md) | 🔲 未開始 |
 
 ## 第四週：實戰演練 (VibeGrid 或 AI Orchestrator)
